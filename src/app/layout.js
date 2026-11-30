@@ -18,7 +18,7 @@ export const metadata = {
   verification: { google: "6AbTX7X93uYi9Gz9Nu4XbC4mCAJMN1f5w799zbvBeM8" },
   metadataBase: new URL("https://varianttraininglab.com"),
   title: {
-    default: `${siteName} | ${tagline}`,
+    default: `${siteName} | Health & Performance Facility`,
     template: `%s | ${siteName}`,
   },
   description:

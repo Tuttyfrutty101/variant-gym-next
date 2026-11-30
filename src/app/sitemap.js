@@ -9,5 +9,6 @@ export default function sitemap() {
     { url: 'https://www.varianttraininglab.com/membership', lastModified: new Date() },
     { url: 'https://www.varianttraininglab.com/schedule', lastModified: new Date() },
     { url: 'https://www.varianttraininglab.com/contact', lastModified: new Date() },
+    { url: 'https://www.varianttraininglab.com/second-opinion', lastModified: new Date() },
   ]
 }

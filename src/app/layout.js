@@ -22,7 +22,7 @@ export const metadata = {
     template: `%s | ${siteName}`,
   },
   description:
-    "Luxury training facility in Santa Barbara offering data driven training, physical therapy, and recovery services. Elevate performance with science backed coaching in an elevated environment.",
+    "Health and performance facility in Santa Barbara offering data driven strength training, physical therapy, and recovery. Expert coaching to help you perform better and stay strong for life.",
   keywords: [
     "Variant Training Lab",
     "Santa Barbara gym",

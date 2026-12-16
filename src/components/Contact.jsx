@@ -141,6 +141,12 @@ export default function Contact({ contactInfo, hours }) {
                   className={styles.hoursList}
                   id="contact-hours"
                 />
+                <div className={styles.hoursNote}>
+                  <p>Friday, December 25th (Christmas): Closed</p>
+                  <p>Saturday, December 26th: Closed</p>
+                  <p>Thursday, December 31st (New Year&rsquo;s Eve): 6:30am – 1:00pm</p>
+                  <p>Friday, January 1st (New Year&rsquo;s Day): Closed</p>
+                </div>
               </div>
             </li>
           </ul>

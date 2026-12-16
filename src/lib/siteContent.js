@@ -17,7 +17,7 @@ export const FALLBACK_SITE_CONTENT = {
     weekday,
     label:
       dayIndex <= 3
-        ? "6:30am to 6:30pm"
+        ? "6:30am to 6:00pm"
         : dayIndex === 4
           ? "6:30am to 2:00pm"
           : dayIndex === 5

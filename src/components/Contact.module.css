@@ -113,6 +113,16 @@
   margin-right: 0;
 }
 
+.hoursNote {
+  margin: 0.6rem 0 0;
+  font-size: 0.7rem;
+  line-height: 1.4;
+}
+
+.hoursNote p {
+  margin: 0 0 0.2rem;
+}
+
 .detailLink {
   color: inherit;
   text-decoration: none;

@@ -113,6 +113,13 @@
   margin-right: 0;
 }
 
+.addressNote {
+  margin: 0.2rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  opacity: 0.8;
+}
+
 .hoursNote {
   margin: 0.6rem 0 0;
   font-size: 0.7rem;

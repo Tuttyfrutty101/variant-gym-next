@@ -109,7 +109,12 @@ export default function Contact({ contactInfo, hours }) {
               <span className={styles.icon} aria-hidden>
                 ⌖
               </span>
-              <span>{contactInfo.address}</span>
+              <div>
+                <span>{contactInfo.address}</span>
+                <p className={styles.addressNote}>
+                  Next to Sutter Physical Therapy and REI &middot; Free parking
+                </p>
+              </div>
             </li>
             <li>
               <span className={styles.icon} aria-hidden>

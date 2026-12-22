@@ -100,10 +100,10 @@ export default function Membership() {
         <div className={styles.heroOverlay} aria-hidden />
         <div className={styles.heroInner}>
           <h1 className={styles.heroMainTitle}>Membership with Benefits</h1>
-          <p className={styles.heroSubheader}>Flexible time commitments</p>
+          <p className={styles.heroSubheader}>Flexible Options</p>
           <div className={styles.heroActions}>
             <Link href="/contact" className={styles.ctaPrimary}>
-              Join Variant
+              Inquire Now
             </Link>
           </div>
         </div>
@@ -181,7 +181,7 @@ export default function Membership() {
             Join Variant today
           </h2>
           <Link href="/contact" className={styles.ctaBandButton}>
-            Get started
+            Inquire Now
           </Link>
         </div>
       </section>
